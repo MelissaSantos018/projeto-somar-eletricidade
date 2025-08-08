@@ -87,32 +87,30 @@ export default function HomePage() {
         {/* Navegação */}
         <nav className="container mx-auto px-4 py-6 pt-20">
           <div className="flex items-center justify-between">
-            <div className="flex items-center space-x-2">
+            <div className="flex items-center space-x-2 ml-32">
               <Zap className="h-8 w-8 text-yellow-600" />
-            </div>
-
-            <div className="flex items-center space-x-8">
               <img 
                 src="/images/somar-logo.png" 
                 alt="Somar Engenharia" 
-                className="h-24 w-auto mr-8"
+                className="h-24 w-auto"
               />
-              <div className="hidden md:flex space-x-8">
-                <Link href="#inicio" className="text-yellow-600 hover:text-yellow-800 transition-colors font-medium">
-                  Início
-                </Link>
-                <Link href="#sobre" className="text-yellow-600 hover:text-yellow-800 transition-colors font-medium">
-                  Sobre
-                </Link>
-                <Link href="#servicos" className="text-yellow-600 hover:text-yellow-800 transition-colors font-medium">
-                  Serviços
-                </Link>
-                <Link href="#contatos" className="text-yellow-600 hover:text-yellow-800 transition-colors font-medium">
-                  Contatos
-                </Link>
-              </div>
             </div>
             
+            <div className="hidden md:flex space-x-8">
+              <Link href="#inicio" className="text-yellow-600 hover:text-yellow-800 transition-colors font-medium">
+                Início
+              </Link>
+              <Link href="#sobre" className="text-yellow-600 hover:text-yellow-800 transition-colors font-medium">
+                Sobre
+              </Link>
+              <Link href="#servicos" className="text-yellow-600 hover:text-yellow-800 transition-colors font-medium">
+                Serviços
+              </Link>
+              <Link href="#contatos" className="text-yellow-600 hover:text-yellow-800 transition-colors font-medium">
+                Contatos
+              </Link>
+            </div>
+
             <Button variant="secondary" className="bg-yellow-500 text-white hover:bg-yellow-600">
               Orçamento Grátis
             </Button>
